@@ -1,0 +1,84 @@
+body {
+    margin: 20px;
+    
+    /*
+    ✅ Challenge: 
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Courier New, Courier, monospace; /* Courier New */
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 15px;
+    
+    display: flex;
+    justify-content: space-around;
+
+    /*
+    ✅ Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+    text-align: center;
+    background: #DD959D; /* Old Rose */
+    color: #403344; /* Vintage Grape */
+    
+    border-bottom: 6px solid #996336; /* Toffee Browm */
+    border-right: 6px solid #996336; /* Added border-right */
+    border-radius: 22px; /* Added border-radius */
+    
+    /* X-offset, Y-offset, Blur, Spread, Color */
+    box-shadow: 11px 11px 22px 6px #52353D; 
+    
+    overflow: hidden;
+    
+    /* Card animation */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 14px 14px 28px 8px #52353D;
+}
+
+.avatar {
+    /* Height and width adjusted slighty for my avatar */
+    height: 190px;
+    width: 160px;
+    margin-left: 6px;
+    
+    border: 2px solid #52353D;
+    border-radius: 6px;
+    
+    /* Smooth image hover effect */
+    transition: transform 0.5s ease; 
+}
+
+.card:hover .avatar {
+    transform: scale(1.1);
+}
+
+.location {
+    font-size: 14px;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s) ✅
+- add border radius ✅
+- shuffle the layout ✅
+- shadows        🤯 ✅
+- hover effects  🤯🤯 ✅
+- animations     🤯🤯🤯 ✅
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
